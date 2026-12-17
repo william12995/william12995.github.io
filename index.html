@@ -1,22 +1,150 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8" />
-        <link rel="icon" type="image/svg+xml" href="/images/icons/resume.ico" />
-        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <meta name="description" content="A simple and minimalistic resumé template." />
-        <meta name="author" content="Ryan Balieiro" />
-        <title>Lin William's Resume </title>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Chih-Han Lin — computational cognitive science of language.">
+<title>Chih-Han Lin</title>
+<style>
+  body {
+    font-family: Georgia, "Times New Roman", "Noto Serif TC", serif;
+    color: #1a1a1a;
+    background: #fff;
+    line-height: 1.65;
+    margin: 0;
+    padding: 3.5rem 1.25rem 4rem;
+  }
+  main { max-width: 42rem; margin: 0 auto; }
+  h1 { font-size: 1.9rem; font-weight: normal; margin: 0 0 0.25rem; }
+  .affiliation { color: #444; margin: 0 0 0.25rem; }
+  .contact { color: #444; margin: 0 0 2.5rem; font-size: 0.95rem; }
+  h2 {
+    font-size: 1.05rem; font-weight: bold;
+    margin: 2.25rem 0 0.6rem;
+    border-bottom: 1px solid #ddd; padding-bottom: 0.3rem;
+  }
+  p { margin: 0.6rem 0; }
+  ul { margin: 0.6rem 0; padding-left: 1.25rem; }
+  li { margin: 0.3rem 0; }
+  a { color: #1a4f8a; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .entry { margin: 0.9rem 0; }
+  .entry .title { font-weight: bold; }
+  .entry .meta { color: #555; font-size: 0.92rem; }
+  footer { margin-top: 3.5rem; color: #888; font-size: 0.85rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Chih-Han Lin <span lang="zh-Hant">（林智瀚）</span></h1>
+  <p class="affiliation">M.A. student, Graduate Institute of Linguistics, National Taiwan University<br>
+    LOPE Lab (Lab of Ontologies, Language Processing and e-Humanities)</p>
+  <p class="contact">
+    Taipei, Taiwan ·
+    <a href="mailto:r13142001@ntu.edu.tw">r13142001@ntu.edu.tw</a> ·
+    <a href="https://github.com/william12995">GitHub</a>
+  </p>
 
-        <!-- Fonts -->
-        <link href="https://fonts.googleapis.com/css?family=Saira:400,700" rel="stylesheet" type="text/css">
-        <link href="https://fonts.googleapis.com/css?family=Archivo:400,700" rel="stylesheet" type="text/css">
-        <link href="https://fonts.googleapis.com/css?family=Lato:400,700,400italic,700italic" rel="stylesheet" type="text/css">
-      <script type="module" crossorigin src="/assets/index-d8d67109.js"></script>
-      <link rel="stylesheet" href="/assets/index-5d75c12f.css">
-    </head>
-    <body class="no-scroll" style="background-color: #212529">
-        <div id="app"></div>
-        
-    </body>
+  <h2>About</h2>
+  <p>
+    I work in the computational cognitive science of language. My central
+    question is how computational models and neural representations can be
+    used to investigate, operationalize, and test theories of human
+    language, cognition, knowledge organization, and conceptual structure.
+  </p>
+  <p>
+    In practice, this means taking constructs from cognitive linguistics and
+    cognitive semantics — mental spaces, conceptual integration, semantic
+    representation — and turning them into measurable, falsifiable hypotheses
+    about the internal representations of large language models. I am
+    interested not only in where such theories succeed, but in where they
+    fail, and in what those failures reveal about both the theory and the
+    model.
+  </p>
+
+  <h2>Research Interests</h2>
+  <ul>
+    <li>Cognitive linguistics and cognitive semantics</li>
+    <li>Mental Spaces Theory and Conceptual Blending Theory</li>
+    <li>LLM internal representations and mechanistic interpretability</li>
+    <li>Representation learning and latent-space structure</li>
+    <li>Semantic representation, including density-matrix approaches</li>
+    <li>Computational linguistics / NLP</li>
+    <li>Language homogenization and semantic change in online and AI-agent communities</li>
+  </ul>
+
+  <h2>Current Research</h2>
+  <div class="entry">
+    <div class="title">Mental Spaces × Large Language Models</div>
+    <p>
+      Master's thesis project. Testing whether LLM internal representations
+      exhibit structures corresponding to mental-space organization —
+      partitioning, connectors, and selective propagation — using probing
+      and causal intervention, and exploring latent-prediction views of
+      transitions between spaces.
+    </p>
+  </div>
+  <div class="entry">
+    <div class="title">LLM Forecasting and Silicon Sampling</div>
+    <p>
+      Examining the gap between what language models say when simulating
+      human judgment and what their internal representations encode, and how
+      question pragmatics systematically distorts such measurements.
+    </p>
+  </div>
+
+  <div class="entry">
+    <div class="title">LLM Homogenization and Community Language Change</div>
+    <p>
+      Using a large-scale Taiwanese social media corpus (PTT and Dcard,
+      2004–2024) as a human baseline for studying how language changes —
+      and potentially homogenizes — in AI-mediated and AI-agent
+      communities, including lexical diffusion, semantic drift, and
+      evaluative discourse.
+    </p>
+  </div>
+
+  <h2>Publications</h2>
+  <div class="entry">
+    <div class="title">Lexical Persistence Without Semantic Entrenchment in AI Agent Communities</div>
+    <div class="meta">Chih-Han Lin, Yu-Yun Chang, Po-Ya Angela Wang, Shu-Kai Hsieh.
+    arXiv preprint, 2026.
+    <a href="https://arxiv.org/abs/2610.20365">arXiv:2610.20365</a></div>
+  </div>
+  <div class="entry">
+    <div class="title">Do AI Agents Gossip? Evaluative Talk in Human and AI-Agent Online Communities</div>
+    <div class="meta">Yong-Hui Hua, Chih-Han Lin, Shu-Kai Hsieh.
+    arXiv preprint, 2026.
+    <a href="https://arxiv.org/html/2610.20360">arXiv:2610.20360</a></div>
+  </div>
+
+  <h2>Presentations</h2>
+  <div class="entry">
+    <div class="title">Arabic Geminate Consonants: Acoustic Patterns and Production
+    Challenges for Mandarin Speakers</div>
+    <div class="meta">Oxford Postgraduate Conference in Linguistics, 2025.</div>
+  </div>
+
+  <h2>Education</h2>
+  <div class="entry">
+    <div class="title">National Taiwan University</div>
+    <div class="meta">M.A. in Linguistics, 2024 – 2027 (expected)</div>
+  </div>
+  <div class="entry">
+    <div class="title">National Chengchi University</div>
+    <div class="meta">B.A. in Arabic Language and Literature, 2020 – 2024;
+    double major in Japanese, minor in Korean</div>
+  </div>
+
+  <h2>Background</h2>
+  <p>
+    My path into this field began with language itself — Arabic, then
+    cognitive linguistics, then computational representation. The surface
+    changed; the underlying question did not: how are meaning and concepts
+    represented, organized, and transformed?
+  </p>
+
+  <footer>Last updated December 2026.</footer>
+</main>
+</body>
 </html>
